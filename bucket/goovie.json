@@ -1,12 +1,12 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Pure Go terminal streaming suite for Movies, TV Shows, Anime, and K-Drama",
   "homepage": "https://github.com/G00VIE/Goovie",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/G00VIE/Goovie/releases/download/v1.1.2/goovie_1.1.2_windows_amd64.zip",
-      "hash": "701fa8c4d5ae9095507bf253342adffb8ea95908b08b9b2f0de60ef751a51790"
+      "url": "https://github.com/G00VIE/Goovie/releases/download/v1.1.3/goovie_1.1.3_windows_amd64.zip",
+      "hash": "91315bbd93c9d70c5473bab725b04968036b19c67c212a01d00c180cefe75cd7"
     }
   },
   "bin": "goovie.exe",
